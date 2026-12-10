@@ -2,6 +2,12 @@
 
 Un atelier MCP qui tourne chez vous : une interface locale, un graphe Neo4j, des archives chiffrées et des outils pour vos procédures et vos brouillons. Aucun compte Funesterie n’est nécessaire.
 
+## Studio local : préversion 0.12.0-preview.3
+
+**[Voir la version Studio](https://github.com/Funesterie/module-kit/releases/tag/v0.12.0-preview.3)** · [Télécharger le ZIP complet (≈ 493 Mo)](https://github.com/Funesterie/module-kit/releases/download/v0.12.0-preview.3/module-kit-0.12.0-preview.3-amd64.zip)
+
+Capture Windows ciblée, aperçu de fenêtre sans son, analyse de fichier locale et tâche de démo dans la vraie file. Le port local est **18822**. Quatre appels QFlush visuels et deux états d’agents locaux sont raccordés : pas de pilotage clavier/manette/souris ni de connexion à Janus, Vivy, Codex ou au superviseur A11.
+
 ## Essayer la nouvelle démo NOSSEN
 
 **[Préversion 0.12 avec atelier démo](https://github.com/Funesterie/module-kit/releases/tag/v0.12.0-preview.1)** · [Télécharger le ZIP complet (≈ 492 Mo)](https://github.com/Funesterie/module-kit/releases/download/v0.12.0-preview.1/module-kit-0.12.0-preview.1-amd64.zip)
