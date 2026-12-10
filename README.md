@@ -2,6 +2,14 @@
 
 Un atelier MCP qui tourne chez vous : une interface locale, un graphe Neo4j, des archives chiffrées et des outils pour vos procédures et vos brouillons. Aucun compte Funesterie n’est nécessaire.
 
+## Essayer la nouvelle démo NOSSEN
+
+**[Préversion 0.12 avec atelier démo](https://github.com/Funesterie/module-kit/releases/tag/v0.12.0-preview.1)** · [Télécharger le ZIP complet (≈ 492 Mo)](https://github.com/Funesterie/module-kit/releases/download/v0.12.0-preview.1/module-kit-0.12.0-preview.1-amd64.zip)
+
+Dans l’atelier, cliquez sur **Lancer l’atelier démo** pour essayer Neo4j, Logic Reduce et Zen sans clé API. La préversion utilise un projet Docker séparé et le port **18812**. Sous Windows, le premier démarrage peut prendre environ une minute ; le lanceur affiche son avancement.
+
+## Télécharger la préversion 0.11.1
+
 **[Télécharger le ZIP complet 0.11.1 (≈ 492 Mo)](https://github.com/Funesterie/module-kit/releases/download/v0.11.1/module-kit-0.11.1-amd64.zip)** · [Notes de version et empreinte SHA-256](https://github.com/Funesterie/module-kit/releases/tag/v0.11.1)
 
 Prenez `module-kit-0.11.1-amd64.zip` dans les fichiers de la version, pas l’archive « Source code » générée par GitHub : le ZIP complet contient déjà les deux images Docker.
