@@ -2,9 +2,9 @@
 
 Un atelier MCP qui tourne chez vous : une interface locale, un graphe Neo4j, des archives chiffrées et des outils pour vos procédures et vos brouillons. Aucun compte Funesterie n’est nécessaire.
 
-**[Télécharger le ZIP complet 0.11.0 (≈ 467 Mo)](https://github.com/Funesterie/module-kit/releases/download/v0.11.0/module-kit-0.11.0-amd64.zip)** · [Notes de version et empreinte SHA-256](https://github.com/Funesterie/module-kit/releases/tag/v0.11.0)
+**[Télécharger le ZIP complet 0.11.1 (≈ 492 Mo)](https://github.com/Funesterie/module-kit/releases/download/v0.11.1/module-kit-0.11.1-amd64.zip)** · [Notes de version et empreinte SHA-256](https://github.com/Funesterie/module-kit/releases/tag/v0.11.1)
 
-Prenez `module-kit-0.11.0-amd64.zip` dans les fichiers de la version, pas l’archive « Source code » générée par GitHub : le ZIP complet contient déjà les deux images Docker.
+Prenez `module-kit-0.11.1-amd64.zip` dans les fichiers de la version, pas l’archive « Source code » générée par GitHub : le ZIP complet contient déjà les deux images Docker.
 
 ## Premier démarrage
 
