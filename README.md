@@ -2,7 +2,14 @@
 
 Un atelier MCP qui tourne chez vous : une interface locale, un graphe Neo4j, des archives chiffrées et des outils pour vos procédures et vos brouillons. Aucun compte Funesterie n’est nécessaire.
 
-## Studio local : préversion 0.12.0-preview.3
+## Studio local : préversion 0.12.0-preview.5
+
+**[Télécharger le ZIP complet (~ 467 Mo)](https://github.com/Funesterie/module-kit/releases/download/v0.12.0-preview.5/module-kit-0.12.0-preview.5-amd64.zip)** · [Notes de version, compagnon voix et empreintes SHA-256](https://github.com/Funesterie/module-kit/releases/tag/v0.12.0-preview.5)
+
+Capture de fenêtre, plan personnel, diagnostic Logic Reduce / Zen et banc d’essai des commandes. Le compagnon Windows facultatif transcrit les WAV courts en français localement après installation du modèle. La grille de test ne pilote pas un jeu installé ; Killer Instinct/RomStation, Janus/Vivy hébergés et l’exécuteur A11/Codex distant ne sont pas inclus. Le Studio utilise le port **18822**.
+
+
+## Archive Studio : préversion 0.12.0-preview.3
 
 **[Voir la version Studio](https://github.com/Funesterie/module-kit/releases/tag/v0.12.0-preview.3)** · [Télécharger le ZIP complet (≈ 493 Mo)](https://github.com/Funesterie/module-kit/releases/download/v0.12.0-preview.3/module-kit-0.12.0-preview.3-amd64.zip)
 
